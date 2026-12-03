@@ -230,6 +230,18 @@ code { font-family: var(--font-mono); font-size: 0.92em; }
 /* ---------------------------------------------------------------- hero */
 
 .agp-hero { padding-top: 3rem; }
+.agp-announcement {
+  padding: .65rem 1.2rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--demo);
+  color: var(--accent);
+  font-size: 1rem;
+  text-align: center;
+  text-decoration: none;
+}
+.agp-announcement:hover { text-decoration: underline; }
+.agp-announcement:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 .agp-title {
   font-size: clamp(2.3rem, 1.2rem + 4.4vw, 3.65rem);
